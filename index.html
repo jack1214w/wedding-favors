@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>婚禮桌上禮候選清單</title>
+<style>
+  :root { --bg:#fbf7f4; --card:#fff; --text:#3a2f2b; --muted:#8a7b74; --accent:#c0705a; --ok:#4f8a5b; --warn:#b5832b; --line:#eadfd8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { padding:24px 18px 8px; max-width:720px; margin:0 auto; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:.9rem; }
+  .rule { background:#fff3ee; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:14px 0 4px; font-size:.92rem; }
+  main { max-width:720px; margin:0 auto; padding:8px 14px 40px; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
+  .filters button { border:1px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:6px 14px; font-size:.9rem; }
+  .filters button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:12px 0; }
+  .card h2 { font-size:1.1rem; margin:0 0 2px; }
+  .shop { color:var(--muted); font-size:.88rem; }
+  .tags { margin:6px 0; display:flex; gap:6px; flex-wrap:wrap; }
+  .tag { font-size:.78rem; padding:2px 9px; border-radius:999px; background:#f3ebe6; }
+  .tag.pick { background:var(--accent); color:#fff; }
+  .tag.ok { background:#e5f1e7; color:var(--ok); }
+  .tag.ask { background:#f8eedb; color:var(--warn); }
+  dl { margin:6px 0 0; display:grid; grid-template-columns:3.5em 1fr; gap:2px 8px; font-size:.93rem; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  a.buy { display:inline-block; margin-top:10px; color:var(--accent); font-weight:600; text-decoration:none; }
+  .out { font-size:.9rem; color:var(--muted); }
+  .out li { margin:3px 0; }
+  h3 { font-size:1rem; margin:28px 0 6px; }
+  footer { text-align:center; color:var(--muted); font-size:.8rem; padding:0 0 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>婚禮桌上禮候選清單</h1>
+  <div class="sub" id="meta">載入中…</div>
+  <div class="rule" id="rule"></div>
+</header>
+<main>
+  <div class="filters" id="filters"></div>
+  <div id="list"></div>
+  <h3>看過但不適合的</h3>
+  <ul class="out" id="out"></ul>
+</main>
+<footer>尺寸與價格以店家頁面為準，整理日期之後可能有變動。</footer>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+let data, filter = "全部";
+function render() {
+  const items = data.items.filter(i => filter === "全部" || (filter === "推薦" ? i.pick : i.category === filter));
+  document.getElementById("list").innerHTML = items.map(i => `
+    <div class="card">
+      <h2>${esc(i.name)}</h2>
+      <div class="shop">${esc(i.shop)}・${esc(i.added)} 加入</div>
+      <div class="tags">
+        ${i.pick ? '<span class="tag pick">推薦</span>' : ''}
+        <span class="tag">${esc(i.category)}</span>
+        <span class="tag ${i.fit === '放得進' ? 'ok' : 'ask'}">${esc(i.fit)}</span>
+      </div>
+      <dl>
+        <dt>尺寸</dt><dd>${esc(i.size)}</dd>
+        <dt>價格</dt><dd>${esc(i.price)}</dd>
+        <dt>備註</dt><dd>${esc(i.note)}</dd>
+      </dl>
+      ${/^https:\/\//.test(i.url) ? `<a class="buy" href="${esc(i.url)}" target="_blank" rel="noopener">看商品頁 →</a>` : ''}
+    </div>`).join("") || '<p class="sub">這個分類還沒有品項。</p>';
+  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.dataset.f === filter));
+}
+fetch("items.json", {cache:"no-store"}).then(r => r.json()).then(d => {
+  data = d;
+  document.getElementById("meta").textContent = `袋子：${d.bag}・共 ${d.items.length} 項・最後更新 ${d.updated}`;
+  document.getElementById("rule").textContent = "放得進的標準：" + d.rule;
+  const cats = ["全部", "推薦", ...new Set(d.items.map(i => i.category))];
+  document.getElementById("filters").innerHTML = cats.map(c => `<button data-f="${esc(c)}">${esc(c)}</button>`).join("");
+  document.getElementById("filters").onclick = e => { if (e.target.dataset.f) { filter = e.target.dataset.f; render(); } };
+  document.getElementById("out").innerHTML = (d.ruled_out || []).map(t => `<li>${esc(t)}</li>`).join("");
+  render();
+}).catch(() => { document.getElementById("meta").textContent = "清單載入失敗，請重新整理。"; });
+</script>
+</body>
+</html>

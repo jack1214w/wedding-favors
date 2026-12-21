@@ -1,0 +1,64 @@
+{
+  "updated": "2026-12-21",
+  "bag": "7 × 11 公分透明袋",
+  "rule": "物品寬加厚不超過約 6 公分、長不超過約 9 公分，袋口才有空間封起來。這是假設袋子沒有側邊打底推算的；若有打底，可以放厚一點的東西。",
+  "items": [
+    {
+      "id": 1, "added": "2026-12-21", "category": "糖果", "pick": true,
+      "name": "曼陀珠二入喜糖包", "shop": "幸福朵朵",
+      "size": "5.5 × 7.5 公分", "fit": "放得進",
+      "price": "每包 NT$25（原價 NT$33）",
+      "note": "保存一年以上，大人小孩都能吃。接單後約 3–5 天做好，建議提前 10 天以上訂。",
+      "url": "https://www.liwu.tw/products/gg373"
+    },
+    {
+      "id": 2, "added": "2026-12-21", "category": "甜點", "pick": true,
+      "name": "幸福婚禮主題印字棉花糖", "shop": "Chichi's 婚禮小物",
+      "size": "單顆連包裝 5.5 × 8.5 公分（棉花糖約 3 × 3.2 公分）", "fit": "放得進",
+      "price": "頁面沒寫價格，要問店家",
+      "note": "每顆獨立包裝，款式隨機。小孩會喜歡。高雄有旗艦店可自取。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1369"
+    },
+    {
+      "id": 3, "added": "2026-12-21", "category": "甜點", "pick": true,
+      "name": "雙囍臨門手工餅乾", "shop": "Chichi's 婚禮小物",
+      "size": "餅乾直徑 5 公分；店家原包裝 7 × 12 公分", "fit": "要問店家",
+      "price": "每片 NT$35，20 片起訂",
+      "note": "店家原包裝放不進袋子，要問能不能只用單片密封。收到後 14 天內要吃完，要接近婚期才訂。",
+      "url": "https://www.chichiswedding.com/en/products/%E9%9B%99%E5%9B%8D%E8%87%A8%E9%96%80%E6%89%8B%E5%B7%A5%E9%A4%85%E4%B9%BE"
+    },
+    {
+      "id": 4, "added": "2026-12-21", "category": "糖果", "pick": false,
+      "name": "單條婚禮主題迷你曼陀珠", "shop": "幸福朵朵",
+      "size": "高約 4.5 公分", "fit": "放得進",
+      "price": "每條 NT$10–12",
+      "note": "滿 100 條免費印名字，保存一年以上。可以和別的東西一起放。",
+      "url": "https://www.liwu.tw/products/g1316"
+    },
+    {
+      "id": 5, "added": "2026-12-21", "category": "糖果", "pick": false,
+      "name": "囍字森永牛奶糖（單顆）", "shop": "Urs Wedding",
+      "size": "1.8 × 1.8 公分", "fit": "放得進",
+      "price": "每顆 NT$3–5，400 顆起訂",
+      "note": "一袋可以放 3–5 顆，或搭配其他品項。",
+      "url": "https://urswedding.com/gift_detail_79.html"
+    },
+    {
+      "id": 6, "added": "2026-12-21", "category": "甜點", "pick": false,
+      "name": "可可大囍巧克力", "shop": "Chichi's 婚禮小物",
+      "size": "巧克力 4 × 5 公分；連包裝的尺寸頁面寫了兩種（6 × 10 或 9.5 × 5.5 公分）", "fit": "要問店家",
+      "price": "每顆 NT$18–21，每款 30 顆起訂",
+      "note": "冷藏配送，收到後 14 天內要吃完。",
+      "url": "https://www.chichiswedding.com/en/products/%E5%A4%A7%E5%9B%8D%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%8F%AF%E5%8F%AF"
+    }
+  ],
+  "ruled_out": [
+    "婚禮茶包：包裝多半約 10 × 12 公分，放不進去",
+    "迷你茶罐：4.8 × 5.5 公分的圓罐，太厚",
+    "米香：單包多半 11 × 13 或 5 × 5 × 11 公分，太大",
+    "小熊毛巾：約 10 × 15 公分，太大",
+    "金莎二入喜糖包：5 × 13 公分，太長",
+    "28 公克迷你蜂蜜罐：太厚",
+    "蜂蜜隨身包 10 公克：頁面沒寫尺寸，要問店家"
+  ]
+}
