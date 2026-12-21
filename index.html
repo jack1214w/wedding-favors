@@ -60,7 +60,7 @@ function render() {
       <div class="tags">
         ${i.pick ? '<span class="tag pick">推薦</span>' : ''}
         <span class="tag">${esc(i.category)}</span>
-        <span class="tag ${i.fit === '放得進' ? 'ok' : 'ask'}">${esc(i.fit)}</span>
+        <span class="tag ${i.fit.startsWith("放得進") ? "ok" : "ask"}">${esc(i.fit)}</span>
       </div>
       <dl>
         <dt>尺寸</dt><dd>${esc(i.size)}</dd>
