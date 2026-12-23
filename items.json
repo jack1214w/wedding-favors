@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "bag": "7 × 11 公分透明袋",
   "rule": "物品寬加厚不超過約 6 公分、長不超過約 9 公分，袋口才有空間封起來。這是假設袋子沒有側邊打底推算的；若有打底，可以放厚一點的東西。",
   "items": [
@@ -132,6 +132,136 @@
       "price": "每份 NT$42",
       "note": "滿 100 份可印中文名字，店家會給設計稿確認。盒裝有厚度，放進去會比較緊。",
       "url": "https://www.chichiswedding.com/products/chichiswedding1726"
+    },
+    {
+      "id": 11,
+      "added": "2026-12-22",
+      "category": "糖果",
+      "pick": false,
+      "name": "Kopiko 咖啡糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "單顆含包裝 4.5 × 2.5 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$3",
+      "note": "店家說都用效期半年以上的糖果。喜歡咖啡的賓客會喜歡。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1714"
+    },
+    {
+      "id": 12,
+      "added": "2026-12-22",
+      "category": "糖果",
+      "pick": false,
+      "name": "進口太妃偉特糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 4.5 × 3 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$5–6",
+      "note": "大人小孩都認得。頁面沒寫保存期限。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1126"
+    },
+    {
+      "id": 13,
+      "added": "2026-12-22",
+      "category": "糖果",
+      "pick": false,
+      "name": "日本三麗鷗家族水果糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "單顆約 3.4 × 5 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$5",
+      "note": "包裝可愛，適合小朋友那桌。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1795"
+    },
+    {
+      "id": 14,
+      "added": "2026-12-22",
+      "category": "糖果",
+      "pick": false,
+      "name": "梅心棒棒糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 5 × 9.5 公分",
+      "fit": "放得進（長度較緊）",
+      "price": "每支 NT$6–9",
+      "note": "古早味。長度 9.5 公分，袋口封口的空間比較少。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1149"
+    },
+    {
+      "id": 15,
+      "added": "2026-12-22",
+      "category": "甜點",
+      "pick": false,
+      "name": "草莓大囍字巧克力",
+      "shop": "幸福朵朵（Yahoo 拍賣）",
+      "size": "頁面沒寫尺寸",
+      "fit": "要問店家",
+      "price": "每顆 NT$15",
+      "note": "滿 100 份可以免費印名字。每日搜尋看到巧克力約 4 × 5 公分、要低溫配送，但我 12/23 看的頁面沒寫尺寸和配送方式，要問店家。",
+      "url": "https://tw.bid.yahoo.com/item/100854824679"
+    },
+    {
+      "id": 16,
+      "added": "2026-12-23",
+      "category": "甜點",
+      "pick": false,
+      "name": "時尚創意囍字客製巧克力",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 3 × 2 × 2 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$12",
+      "note": "Hershey's 巧克力。滿 200 顆可以在巧克力上印新人中英文名字。冷藏或常溫加低溫配送，高雄旗艦店可自取。",
+      "url": "https://www.chichiswedding.com/zh-hant/products/chichiswedding1279"
+    },
+    {
+      "id": 17,
+      "added": "2026-12-23",
+      "category": "甜點",
+      "pick": false,
+      "name": "中式風格呷囍酒嫁娶巧克力",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 3 × 2 × 2 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$12",
+      "note": "Hershey's 巧克力，中式喜宴風格，跟呷囍酒牛奶糖很搭。冷藏配送。",
+      "url": "https://www.chichiswedding.com/zh-hant/products/chichiswedding1029"
+    },
+    {
+      "id": 18,
+      "added": "2026-12-23",
+      "category": "甜點",
+      "pick": false,
+      "name": "日本草莓巧克力棉花糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 3.5 × 2 公分",
+      "fit": "放得進",
+      "price": "每顆 NT$7",
+      "note": "頁面一處寫米奇米妮、一處寫小熊維尼，下單前要問清楚是哪款。小朋友會喜歡。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1817"
+    },
+    {
+      "id": 19,
+      "added": "2026-12-23",
+      "category": "糖果",
+      "pick": false,
+      "name": "HARIBO 小熊軟糖",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 6 × 8 公分",
+      "fit": "放得進（寬度較緊）",
+      "price": "每包 NT$8–11",
+      "note": "大家都認得。寬度跟 QQ 軟糖差不多，放進去會比較緊。",
+      "url": "https://www.chichiswedding.com/zh-hant/products/chichiswedding1261"
+    },
+    {
+      "id": 20,
+      "added": "2026-12-23",
+      "category": "糖果",
+      "pick": false,
+      "name": "台灣綜合水果風味棒棒糖（全素）",
+      "shop": "Chichi's 婚禮小物",
+      "size": "約 9.5 × 3 公分",
+      "fit": "放得進（長度較緊）",
+      "price": "每支 NT$6–8",
+      "note": "全素，吃素的賓客也能吃。長度 9.5 公分，封口空間比較少。",
+      "url": "https://www.chichiswedding.com/products/chichiswedding1359"
     }
   ],
   "ruled_out": [
@@ -144,6 +274,14 @@
     "蜂蜜隨身包 10 公克：頁面沒寫尺寸，要問店家",
     "象皮糖二入：9 × 11 公分，太大",
     "香氛袋：8 × 10 公分，太大",
-    "甜筒軟糖：長 14.5 公分，太長"
+    "甜筒軟糖：長 14.5 公分，太長",
+    "心型米香（12/22）：11 × 13 公分，太大",
+    "祝福語牛奶糖喜糖包（12/22）：長 13.5 公分，太長",
+    "泰國冷製皂（12/22）：8 × 8.5 公分，太大",
+    "泰國大米皂（12/22）：厚 2.5 公分，太厚",
+    "香皂玫瑰花（12/22）：太大",
+    "不二家 PEKO 牛奶糖（12/23）：7 × 12 公分，太大",
+    "手寫風囍字迷你包爆米花（12/23）：9 × 10 公分，太大",
+    "花栗鼠巧克力棒（12/23）：含棒長 16 公分，太長"
   ]
 }
